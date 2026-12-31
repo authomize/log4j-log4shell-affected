@@ -38,7 +38,7 @@ i.e. software components you might have used in building your products that you 
 
 
 ## Contributing
-We are happy to recieve contributions from the community. 
+We are happy to receive contributions from the community. 
 Contribution guidelines:
 - Please make a PR editing the raw CSV files. 
 - Please be sure to include a reference source for each added row (claims without a validated link for source of claim will not be accepted)
